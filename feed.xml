@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Robin Blog 2.0</title>
-    <link href="https://robinfamily.shop/feed.xml" rel="self" />
-    <link href="https://robinfamily.shop" />
+    <link href="https://fublog-brown.vercel.app/feed.xml" rel="self" />
+    <link href="https://fublog-brown.vercel.app" />
     <updated>2026-08-27T11:02:51+08:00</updated>
     <author>
         <name>Robin</name>
     </author>
-    <id>https://robinfamily.shop</id>
+    <id>https://fublog-brown.vercel.app</id>
 
     <entry>
         <title>穿越美国腹地：2017，一路驶向麦迪逊</title>
         <author>
             <name>Robin</name>
         </author>
-        <link href="https://robinfamily.shop/2017-road-trip-to-madison.html"/>
-        <id>https://robinfamily.shop/2017-road-trip-to-madison.html</id>
-        <media:content url="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-1.jpg" medium="image" />
+        <link href="https://fublog-brown.vercel.app/2017-road-trip-to-madison.html"/>
+        <id>https://fublog-brown.vercel.app/2017-road-trip-to-madison.html</id>
+        <media:content url="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-1.jpg" medium="image" />
             <category term="生活与旅行"/>
 
         <updated>2026-08-27T11:02:51+08:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-1.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" />
+                        <img src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-1.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" />
                     <p><strong>副标题：从堪萨斯、落基山到威斯康星，一场以毕业典礼为终点的公路旅行</strong></p>
 <p>2017年春天，我再次来到美国。</p>
 <p>这一次，真正的目的地并不是某座国家公园，也不是哪一处著名景点，而是威斯康星州的麦迪逊。儿子将在威斯康星大学麦迪逊分校参加毕业典礼。对我们而言，这不仅是一场旅行的终点，也是多年求学生活的一个节点。</p>
@@ -33,7 +33,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-1.jpg" class="type:primaryImage" alt="儿子高中时期写下的《我在美国上高中》系列文章" /></p>
+                    <p><img src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-1.jpg" class="type:primaryImage" alt="儿子高中时期写下的《我在美国上高中》系列文章" /></p>
                 <p><strong>副标题：从堪萨斯、落基山到威斯康星，一场以毕业典礼为终点的公路旅行</strong></p>
 <p>2017年春天，我再次来到美国。</p>
 <p>这一次，真正的目的地并不是某座国家公园，也不是哪一处著名景点，而是威斯康星州的麦迪逊。儿子将在威斯康星大学麦迪逊分校参加毕业典礼。对我们而言，这不仅是一场旅行的终点，也是多年求学生活的一个节点。</p>
@@ -48,7 +48,7 @@
 <p>我至今还记得邻居送来的鹿肉和辣酱。因为英语不好，彼此没有办法多说什么，只能用最简单的方式表达谢意。多年以后回看，这种小小的尴尬已经不重要，留下来的反而是陌生人之间那一点自然的善意。</p>
 <p>5月3日晚上，我们开始认真收拾行李，把东西一件件搬上车。</p>
 <p>第二天，真正的公路旅行开始了。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-kansas-road-trip-departure.jpg" alt="装满行李、准备出发的 SUV" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-kansas-road-trip-departure-2xl.jpg 1920w"><figcaption>2017 年 5 月｜从堪萨斯出发</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-kansas-road-trip-departure.jpg" alt="装满行李、准备出发的 SUV" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-kansas-road-trip-departure-2xl.jpg 1920w"><figcaption>2017 年 5 月｜从堪萨斯出发</figcaption></figure>
 <h2>二、向西：穿过堪萨斯大平原</h2>
 <p>5月4日早上7点10分，从堪萨斯州劳伦斯出发。</p>
 <p>车一路向西。</p>
@@ -62,27 +62,27 @@
 <p>5月5日早上，我们前往派克峰。</p>
 <p>进入山区以后，先经过水库。蓝色湖面安静地躺在山脚，远处是仍然覆盖着积雪的山峰。公路不断盘旋上升，植被也一点点发生变化。</p>
 <p>越往上走，冬天的痕迹越明显。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-pikes-peak-snow-wall.jpg" alt="派克峰公路旁的雪墙" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-wall-2xl.jpg 1920w"><figcaption>Pikes Peak｜Colorado</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-pikes-peak-snow-wall.jpg" alt="派克峰公路旁的雪墙" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-wall-2xl.jpg 1920w"><figcaption>Pikes Peak｜Colorado</figcaption></figure>
 <p>五月的山下已经是春天，山上却仍然是一片冰雪。当天通往最高处的道路还在清理积雪，车辆只能开到开放路段的尽头。高海拔带来的不适很明显，人会感觉头重、气短，但雪线以上的景色让人很难真正安静下来休息。</p>
 <p>路边甚至能看到带着滑雪装备的人。</p>
 <p>那种场景让我第一次非常直接地感受到美国西部山地的尺度：山并不是远处的一道背景，而是一整套可以驱车深入其中的巨大地貌。</p>
-<figure class="post__image post__image--wide"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-pikes-peak-snow-mountain.jpg" alt="派克峰高处雪山景观" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-pikes-peak-snow-mountain-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Pikes Peak, Colorado</figcaption></figure>
+<figure class="post__image post__image--wide"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-pikes-peak-snow-mountain.jpg" alt="派克峰高处雪山景观" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-pikes-peak-snow-mountain-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Pikes Peak, Colorado</figcaption></figure>
 <p>中午吃了一顿美式烤猪排，下午又去附近的Outlets采购。晚上回到住处时已经累得不行，饭后刚坐到沙发上，很快便睡着了。</p>
 <p>旅行有时候就是这样——白天面对宏大的自然，晚上重新回到锅碗、行李和疲惫之中。</p>
 <h2>四、落基山：雪线之上的世界</h2>
 <p>5月6日，我们继续向北，途经丹佛，进入落基山地区。</p>
 <p>这一天几乎全部留给了山。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-rocky-mountain-lake.jpg" alt="落基山雪山、湖泊与倒影" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-lake-2xl.jpg 1920w"><figcaption>Rocky Mountain｜Colorado</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-rocky-mountain-lake.jpg" alt="落基山雪山、湖泊与倒影" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-lake-2xl.jpg 1920w"><figcaption>Rocky Mountain｜Colorado</figcaption></figure>
 <p>从山脚到高处，森林、湖泊、积雪和裸露岩层不断交替。五月的落基山仍处在春冬交界的状态，山谷已经开始转绿，高处却仍覆盖着大片积雪。</p>
 <p>在一些地方，路边的雪墙甚至高过人。</p>
 <p>阳光照在积雪上非常刺眼，天空蓝得近乎透明。偶尔有云层从雪峰上方压下来，光影迅速改变，刚才还是明亮的山谷，转眼就多了一层冷峻。</p>
 <p>我们在景区里找地方吃午饭。桌子上摆着从路上带来的食物、保温杯、方便面和水果。和餐馆相比，这样的午餐当然谈不上精致，但坐在森林和雪山之间吃一顿热东西，却成了后来非常清晰的一段记忆。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-rocky-mountain-picnic.jpg" alt="落基山途中野餐" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-picnic-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Rocky Mountain, Colorado</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-rocky-mountain-picnic.jpg" alt="落基山途中野餐" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-picnic-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Rocky Mountain, Colorado</figcaption></figure>
 <p>在山谷里还见到了成群的鹿。</p>
 <p>那些动物并没有太多惊慌，只是在不远处低头吃草。人在这种环境里，会很自然地意识到自己只是风景的一部分。</p>
 <p>傍晚离开山区，前往科林斯堡休息。</p>
 <p>饭后又去了附近的水库。暮色慢慢压下来，湖面上最后一点光被山影吞没。白天的雪峰、森林和公路渐渐安静下来。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-rocky-mountain-sunset-lake.jpg" alt="湖边枯树与夕阳" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Rocky Mountain, Colorado</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-rocky-mountain-sunset-lake.jpg" alt="湖边枯树与夕阳" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-rocky-mountain-sunset-lake-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Rocky Mountain, Colorado</figcaption></figure>
 <h2>五、从怀俄明到黑山：广袤、重复与历史</h2>
 <p>5月7日一早，从科罗拉多继续北上。</p>
 <p>进入怀俄明以后，又重新回到巨大而开阔的土地。</p>
@@ -92,9 +92,9 @@
 <p>之后，我们来到南达科他州黑山地区。</p>
 <p>这里最让我印象深刻的，并不仅仅是总统山。</p>
 <p>在总统山附近，还有另一项规模惊人的工程——疯马酋长纪念雕像。工程从1948年开始，直到今天仍在建设。与已经完成的总统山相比，它像是一件仍在时间中生长的作品。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-crazy-horse-memorial.jpg" alt="疯马酋长纪念雕像山体工程" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-crazy-horse-memorial-2xl.jpg 1920w"><figcaption>Crazy Horse Memorial｜South Dakota</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-crazy-horse-memorial.jpg" alt="疯马酋长纪念雕像山体工程" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-crazy-horse-memorial-2xl.jpg 1920w"><figcaption>Crazy Horse Memorial｜South Dakota</figcaption></figure>
 <p>站在那里，很容易意识到，这两座相距不远的山体雕刻，背后代表的并不是同一种历史叙事。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-mount-rushmore.jpg" alt="总统山" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-mount-rushmore-2xl.jpg 1920w"><figcaption>Mount Rushmore｜South Dakota</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-mount-rushmore.jpg" alt="总统山" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-mount-rushmore-2xl.jpg 1920w"><figcaption>Mount Rushmore｜South Dakota</figcaption></figure>
 <p>一边是美国国家历史中的总统形象，另一边则试图纪念北美原住民的文化与尊严。</p>
 <p>旅行真正有意思的地方，往往就在这里：同一片土地，可以同时存在完全不同的记忆。</p>
 <h2>六、恶地国家公园：大地像被时间剖开</h2>
@@ -102,9 +102,9 @@
 <p>一个多小时后进入南达科他州的恶地国家公园。</p>
 <p>在这之前，我对“Badlands”这个名字没有太具体的想象。真正站到观景台上，才发现眼前的地貌和此前一路看到的雪山、森林完全不同。</p>
 <p>大地仿佛被切开了。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-badlands-national-park.jpg" alt="恶地国家公园大景" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-national-park-2xl.jpg 1920w"><figcaption>Badlands National Park｜South Dakota</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-badlands-national-park.jpg" alt="恶地国家公园大景" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-national-park-2xl.jpg 1920w"><figcaption>Badlands National Park｜South Dakota</figcaption></figure>
 <p>沟壑、尖脊和层层侵蚀形成的岩壁一直铺到地平线。颜色并不浓烈，却因为尺度巨大而显得异常荒凉。坐在观景台前，看着这种地貌，很容易产生一种时间被放大的感觉。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-badlands-human-scale.jpg" alt="人物坐在恶地荒原前" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-badlands-human-scale-2xl.jpg 1920w"><figcaption>Badlands National Park｜South Dakota</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-badlands-human-scale.jpg" alt="人物坐在恶地荒原前" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-badlands-human-scale-2xl.jpg 1920w"><figcaption>Badlands National Park｜South Dakota</figcaption></figure>
 <p>这里的地层保存着极为丰富的古生物化石记录，同时也是北美大草原生态的一部分。今天仍能看到草原犬鼠等动物活动。美国国家公园管理局将这里描述为拥有世界上最丰富的化石层之一。 </p>
 <p>公路从这种地貌中穿过，人却显得非常小。</p>
 <p>如果说落基山让人感受到自然的高度，那么恶地让我感受到的是时间的深度。</p>
@@ -112,7 +112,7 @@
 <p>离开恶地附近时，我们还去了民兵导弹国家历史遗址。</p>
 <p>这并不是传统意义上的“风景”。</p>
 <p>地面上看起来仍然只是普通的大平原，但冷战时期，大量洲际弹道导弹就部署在这一带。如今保留下来的设施成为国家历史遗址，其中包括发射控制设施和导弹发射井。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-minuteman-missile-site.jpg" alt="民兵导弹国家历史遗址" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-minuteman-missile-site-2xl.jpg 1920w"><figcaption>Minuteman Missile National Historic Site｜South Dakota</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-minuteman-missile-site.jpg" alt="民兵导弹国家历史遗址" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minuteman-missile-site-2xl.jpg 1920w"><figcaption>Minuteman Missile National Historic Site｜South Dakota</figcaption></figure>
 <p>站在那片安静的草原上，很难把眼前的平静与核战争联系起来。</p>
 <p>但这恰恰是它最令人震动的地方。</p>
 <p>20世纪后半叶，美国与苏联之间的战略威慑并不只存在于新闻、地图和政治语言中，它曾经真实地埋在这些农田和草原下面。</p>
@@ -122,7 +122,7 @@
 <p>离开南达科他以后，我们继续向东进入明尼苏达。</p>
 <p>一路上，风景开始从西部的荒凉重新变得湿润。城市越来越多，树木也更加密集。</p>
 <p>到达明尼阿波利斯一带后，我们去了Mall of America，也去了密西西比河边。之后又安排了一整天购物，从户外用品到服装、耳机，几乎把周边商场和Outlets逛了个遍。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-minnesota-outlet-sunset.jpg" alt="旅途中 Outlet 晚霞" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-minnesota-outlet-sunset-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Minnesota</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-minnesota-outlet-sunset.jpg" alt="旅途中 Outlet 晚霞" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-minnesota-outlet-sunset-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Minnesota</figcaption></figure>
 <p>还体验了一次室内射击。</p>
 <p>现在回头看，这一段似乎和前面的雪山、荒原、核导弹有些脱节，但它其实构成了旅行中很重要的一面。</p>
 <p>一个国家并不只存在于名胜古迹中。</p>
@@ -133,19 +133,19 @@
 <h2>九、麦迪逊：这一路真正的终点</h2>
 <p>进入威斯康星州以后，我的心情开始和前面的旅行不太一样。</p>
 <p>前面一路看山、看湖、看荒原，更多是面对陌生世界的好奇；到了麦迪逊，旅程重新回到了家庭。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-uw-madison-exit-261.jpg" alt="UW–Madison EXIT 261 路牌" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-exit-261-2xl.jpg 1920w"><figcaption>UW–Madison｜Madison, Wisconsin</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-uw-madison-exit-261.jpg" alt="UW–Madison EXIT 261 路牌" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-exit-261-2xl.jpg 1920w"><figcaption>UW–Madison｜Madison, Wisconsin</figcaption></figure>
 <p>威斯康星大学麦迪逊分校就在这座城市里。</p>
 <p>校园依湖而建。五月的草地已经变得翠绿，红砖建筑散落在树木之间，学生们在校园里来来往往。傍晚坐在湖边，看帆船停在水面上，城市慢慢安静下来，很难把这样的场景和几天前南达科他的荒原联系在一起。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-uw-madison-campus.jpg" alt="威斯康星大学麦迪逊分校校园绿地" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-uw-madison-campus-2xl.jpg 1920w"><figcaption>UW–Madison｜Madison, Wisconsin</figcaption></figure>
-<figure class="post__image post__image--wide"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-memorial-union-terrace.jpg" alt="威斯康星大学麦迪逊分校校园生活" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-memorial-union-terrace-2xl.jpg 1920w"><figcaption>Memorial Union Terrace｜Madison, Wisconsin</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-uw-madison-campus.jpg" alt="威斯康星大学麦迪逊分校校园绿地" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-uw-madison-campus-2xl.jpg 1920w"><figcaption>UW–Madison｜Madison, Wisconsin</figcaption></figure>
+<figure class="post__image post__image--wide"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-memorial-union-terrace.jpg" alt="威斯康星大学麦迪逊分校校园生活" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-memorial-union-terrace-2xl.jpg 1920w"><figcaption>Memorial Union Terrace｜Madison, Wisconsin</figcaption></figure>
 <p>但它们确实属于同一段旅程。</p>
 <p>更重要的是，来到这里以后，我又想起儿子很多年前写的那组《我在美国上高中》。</p>
-<style>@media (max-width:29.99em){#road-trip-history-gallery .gallery__item{flex-basis:100%}}</style><div id="road-trip-history-gallery" class="gallery" data-columns="2"><figure class="gallery__item"><a href="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-1.jpg"><img src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-1.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-1-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-2.jpg"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-2.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-2-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-3.jpg"><img src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-3.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-3-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-4.jpg"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-us-high-school-article-4.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-us-high-school-article-4-2xl.jpg 1920w"></a></figure></div><figcaption>儿子高中时期陆续写下的《我在美国上高中》系列文章。多年以后重新读来，看到的已经不只是美国教育，而是一个少年认识世界的过程。</figcaption>
+<style>@media (max-width:29.99em){#road-trip-history-gallery .gallery__item{flex-basis:100%}}</style><div id="road-trip-history-gallery" class="gallery" data-columns="2"><figure class="gallery__item"><a href="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-1.jpg"><img src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-1.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-1-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-2.jpg"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-2.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-2-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-3.jpg"><img src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-3.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-3-2xl.jpg 1920w"></a></figure><figure class="gallery__item"><a href="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-4.jpg"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-us-high-school-article-4.jpg" alt="儿子高中时期写下的《我在美国上高中》系列文章" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-us-high-school-article-4-2xl.jpg 1920w"></a></figure></div><figcaption>儿子高中时期陆续写下的《我在美国上高中》系列文章。多年以后重新读来，看到的已经不只是美国教育，而是一个少年认识世界的过程。</figcaption>
 <p>2009年，他第一次独自来到美国，在一所规模不大的学校开始高中生活。那时候，他面对的是陌生语言、陌生课程、陌生同学和陌生制度。</p>
 <p>他后来在文章里写过自己刚到美国时的好奇，也写过这种新鲜感如何慢慢退去。</p>
 <p>刚开始，一切都是新的；到了第二年以后，生活逐渐恢复成日常。</p>
 <p>他也写过自己对中美教育差异的观察：美国高中不只是看考试成绩，还会关注课程难度、体育、社团、社区服务以及学生长期表现；老师和学生之间相对亲近，但规则依然清晰；大学申请更像是一段长期积累，而不是最后一次考试决定全部结果。</p>
-<figure class="post__image"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-sons-uw-madison-class-notes.jpg" alt="儿子的大学课堂笔记" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-sons-uw-madison-class-notes-2xl.jpg 1920w"><figcaption>儿子的大学课堂笔记｜UW–Madison</figcaption></figure>
+<figure class="post__image"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-sons-uw-madison-class-notes.jpg" alt="儿子的大学课堂笔记" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-sons-uw-madison-class-notes-2xl.jpg 1920w"><figcaption>儿子的大学课堂笔记｜UW–Madison</figcaption></figure>
 <p>多年以后，当我重新看到这些文字，再站在麦迪逊的校园里，它们已经不再只是孩子当年写下的感想。</p>
 <p>它们变成了一条真实走过的路。</p>
 <h2>十、从高中到大学：所谓成长，大多发生在日常里</h2>
@@ -168,7 +168,7 @@
 <p>Camp Randall Stadium里坐满了毕业生和他们的家人。</p>
 <p>大片红色和黑色的学士服铺满场地，观众席几乎坐满。现场的规模远远超过照片能够表达的感觉。</p>
 <p>在人群中找到自己的孩子，其实并不容易。</p>
-<figure class="post__image post__image--wide"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-son-at-uw-madison-graduation.jpg" alt="儿子坐在毕业生席中" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-son-at-uw-madison-graduation-2xl.jpg 1920w"><figcaption>2017 年 5 月 13 日｜Camp Randall Stadium</figcaption></figure>
+<figure class="post__image post__image--wide"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-son-at-uw-madison-graduation.jpg" alt="儿子坐在毕业生席中" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-son-at-uw-madison-graduation-2xl.jpg 1920w"><figcaption>2017 年 5 月 13 日｜Camp Randall Stadium</figcaption></figure>
 <p>但真正重要的也不是能不能看清他的脸。</p>
 <p>坐在看台上，我忽然想起2009年那个第一次独自来美国读高中的少年。</p>
 <p>八年时间，从高中到大学。</p>
@@ -188,7 +188,7 @@
 <p>多年以后，我反而越来越理解这句话。</p>
 <p>所谓“读万卷书”，是从文字中理解世界。</p>
 <p>所谓“行万里路”，是亲自去验证那些理解。</p>
-<figure class="post__image post__image--full"><img loading="lazy" src="https://robinfamily.shop/media/posts/12/2017-madison-lake-sunset.jpg" alt="麦迪逊湖面、帆船与晚霞" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-xs.jpg 640w ,https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-sm.jpg 768w ,https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-md.jpg 1024w ,https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-lg.jpg 1366w ,https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-xl.jpg 1600w ,https://robinfamily.shop/media/posts/12/responsive/2017-madison-lake-sunset-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Madison, Wisconsin</figcaption></figure>
+<figure class="post__image post__image--full"><img loading="lazy" src="https://fublog-brown.vercel.app/media/posts/12/2017-madison-lake-sunset.jpg" alt="麦迪逊湖面、帆船与晚霞" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-xs.jpg 640w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-sm.jpg 768w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-md.jpg 1024w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-lg.jpg 1366w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-xl.jpg 1600w ,https://fublog-brown.vercel.app/media/posts/12/responsive/2017-madison-lake-sunset-2xl.jpg 1920w"><figcaption>2017 年 5 月｜Madison, Wisconsin</figcaption></figure>
 <p>而人生真正的成长，也许正发生在两者不断相互印证的过程中。</p>
 <p>2017年的这趟旅行，最终抵达麦迪逊。</p>
 <p>但对于一个刚刚大学毕业的年轻人来说，那一天显然不是终点。</p>
@@ -201,15 +201,15 @@
         <author>
             <name>Robin</name>
         </author>
-        <link href="https://robinfamily.shop/autumn-fuxian-lake.html"/>
-        <id>https://robinfamily.shop/autumn-fuxian-lake.html</id>
-        <media:content url="https://robinfamily.shop/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" medium="image" />
+        <link href="https://fublog-brown.vercel.app/autumn-fuxian-lake.html"/>
+        <id>https://fublog-brown.vercel.app/autumn-fuxian-lake.html</id>
+        <media:content url="https://fublog-brown.vercel.app/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" medium="image" />
             <category term="生活与旅行"/>
 
         <updated>2026-08-23T23:55:16+08:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://robinfamily.shop/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" alt="落日余晖" />
+                        <img src="https://fublog-brown.vercel.app/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" alt="落日余晖" />
                     <h2 class="PDq2pG_selectionAnchorContainer" data-section-id="yhlidm" data-start="632" data-end="636">序</h2>
 <p data-start="638" data-end="657">癸卯秋末，余乘车自昆明出，抵抚仙湖畔。</p>
 <p data-start="659" data-end="704">湖水清澈，四围山峦如黛。古人有云：“滇山惟多土，故多壅流成海，而流多浑浊，惟抚仙湖最清。”</p>
@@ -220,7 +220,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://robinfamily.shop/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" class="type:primaryImage" alt="落日余晖" /></p>
+                    <p><img src="https://fublog-brown.vercel.app/media/posts/9/Tu-Pian_2026-08-24_000151_469.png" class="type:primaryImage" alt="落日余晖" /></p>
                 <h2 class="PDq2pG_selectionAnchorContainer" data-section-id="yhlidm" data-start="632" data-end="636">序</h2>
 <p data-start="638" data-end="657">癸卯秋末，余乘车自昆明出，抵抚仙湖畔。</p>
 <p data-start="659" data-end="704">湖水清澈，四围山峦如黛。古人有云：“滇山惟多土，故多壅流成海，而流多浑浊，惟抚仙湖最清。”</p>
@@ -277,15 +277,15 @@
         <author>
             <name>Robin</name>
         </author>
-        <link href="https://robinfamily.shop/why-i-built-my-investment-research-system.html"/>
-        <id>https://robinfamily.shop/why-i-built-my-investment-research-system.html</id>
-        <media:content url="https://robinfamily.shop/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" medium="image" />
+        <link href="https://fublog-brown.vercel.app/why-i-built-my-investment-research-system.html"/>
+        <id>https://fublog-brown.vercel.app/why-i-built-my-investment-research-system.html</id>
+        <media:content url="https://fublog-brown.vercel.app/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" medium="image" />
             <category term="投资笔记"/>
 
         <updated>2026-08-23T22:51:45+08:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://robinfamily.shop/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" alt="投资研究工作台" />
+                        <img src="https://fublog-brown.vercel.app/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" alt="投资研究工作台" />
                     <div class="relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex">
 <div class="flex min-h-0 grow flex-col text-sm">
 <div class="qMYqUG_convSearchResultHighlightRoot">
@@ -305,7 +305,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://robinfamily.shop/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" class="type:primaryImage" alt="投资研究工作台" /></p>
+                    <p><img src="https://fublog-brown.vercel.app/media/posts/8/ChatGPT-Image-2026Nian-8Yue-23Ri-22_45_30.png" class="type:primaryImage" alt="投资研究工作台" /></p>
                 <div class="relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex">
 <div class="flex min-h-0 grow flex-col text-sm">
 <div class="qMYqUG_convSearchResultHighlightRoot">
@@ -468,15 +468,15 @@
         <author>
             <name>Robin</name>
         </author>
-        <link href="https://robinfamily.shop/my-first-conversation-with-ai.html"/>
-        <id>https://robinfamily.shop/my-first-conversation-with-ai.html</id>
-        <media:content url="https://robinfamily.shop/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" medium="image" />
+        <link href="https://fublog-brown.vercel.app/my-first-conversation-with-ai.html"/>
+        <id>https://fublog-brown.vercel.app/my-first-conversation-with-ai.html</id>
+        <media:content url="https://fublog-brown.vercel.app/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" medium="image" />
             <category term="科技与折腾"/>
 
         <updated>2026-08-23T21:49:16+08:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://robinfamily.shop/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" alt="我与AI的第一次对话" />
+                        <img src="https://fublog-brown.vercel.app/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" alt="我与AI的第一次对话" />
                     <p class="PDq2pG_selectionAnchorContainer" data-start="221" data-end="251">很难准确记得，我第一次打开 ChatGPT 时究竟问了什么。</p>
 <p data-start="256" data-end="319">那时候，人工智能对我来说还只是一个新鲜的工具。和很多人一样，我最初只是带着好奇心，试着问一些很简单的问题，看看它究竟能做什么。</p>
 <p data-start="324" data-end="350">在我目前还能找到的早期记录里，有一个非常简单的问题：</p>
@@ -486,7 +486,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://robinfamily.shop/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" class="type:primaryImage" alt="我与AI的第一次对话" /></p>
+                    <p><img src="https://fublog-brown.vercel.app/media/posts/7/ChatGPT-Image-2026Nian-8Yue-23Ri-21_43_55.png" class="type:primaryImage" alt="我与AI的第一次对话" /></p>
                 <p class="PDq2pG_selectionAnchorContainer" data-start="221" data-end="251">很难准确记得，我第一次打开 ChatGPT 时究竟问了什么。</p>
 <p data-start="256" data-end="319">那时候，人工智能对我来说还只是一个新鲜的工具。和很多人一样，我最初只是带着好奇心，试着问一些很简单的问题，看看它究竟能做什么。</p>
 <p data-start="324" data-end="350">在我目前还能找到的早期记录里，有一个非常简单的问题：</p>
